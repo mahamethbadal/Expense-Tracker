@@ -1,0 +1,113 @@
+        :root {
+            --bg: #eef4ff;
+            --card: #ffffff;
+            --primary: #1e40af;
+            /* blue */
+            --soft: #e0ebff;
+            /* light blue */
+            --accent: #60a5fa;
+            /* blue light */
+        }
+
+        * {
+            box-sizing: border-box;
+            font-family: Inter, system-ui, Arial
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            padding: 30px
+        }
+
+        .wrapper {
+            max-width: 1200px;
+            margin: auto;
+            background: #fff;
+            border-radius: 26px;
+            padding: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px
+        }
+
+        h1 {
+            margin-top: 0
+        }
+
+        .total-card {
+            background: var(--primary);
+            color: #fff;
+            padding: 22px;
+            border-radius: 22px;
+            width: 260px
+        }
+
+        .total-card p {
+            margin: 0;
+            opacity: .8
+        }
+
+        .total-card h2 {
+            margin: 10px 0 0
+        }
+
+        .item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #eef4ff;
+            border-radius: 14px;
+            padding: 14px;
+            margin-bottom: 12px
+        }
+
+        .right {
+            background: #f5f9ff;
+            border-radius: 26px;
+            padding: 26px
+        }
+
+        .profile {
+            background: #fff;
+            border-radius: 20px;
+            padding: 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 14px
+        }
+
+        input,
+        select,
+        button {
+            padding: 12px;
+            border-radius: 12px;
+            border: 1px solid #ddd;
+            font-size: 15px
+        }
+
+        button {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            cursor: pointer
+        }
+
+        .radio {
+            display: flex;
+            gap: 16px;
+            font-size: 14px
+        }
+
+        @media(max-width:900px) {
+            .wrapper {
+                grid-template-columns: 1fr
+            }
+        }
